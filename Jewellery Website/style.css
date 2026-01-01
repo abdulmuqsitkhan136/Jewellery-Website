@@ -1,0 +1,437 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+  color: #333;
+  background: #fff;
+}
+
+/* Header */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: #111;
+  color: #fff;
+}
+
+.navbar .logo {
+  font-size: 1.5rem;
+  font-family: "Playfair Display", serif;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  font-size: 20px;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 0.95rem;
+}
+
+.btn-primary {
+  background: #c59d5f;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #b18447;
+}
+
+.btn-outline {
+  border: 2px solid #c59d5f;
+  color: #c59d5f;
+  padding: 10px 20px;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-outline:hover {
+  background: #c59d5f;
+  color: #fff;
+}
+
+/* Hero */
+.hero {
+  background: url(./bg.png1.jpg) center/cover no-repeat ;
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  flex-direction: column;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  line-height: 1.4;
+  font-family: "Playfair Display", serif;
+}
+
+.hero span {
+  color: #c59d5f;
+}
+
+/* About */
+.about {
+  text-align: center;
+  padding: 60px 10%;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.about-item img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.about-item p {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* Feature */
+.feature {
+  display: flex;
+  align-items: center;
+  padding: 80px 10%;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.feature img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Customer speak */
+.customer {
+  display: flex;
+  align-items: center;
+  padding: 80px 10%;
+  background: #faf6f0;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.customer-image {
+  flex: 1;
+ 
+}
+
+.customer-review h3 {
+  font-family: "Playfair Display", serif;
+  color: #c59d5f;
+}
+
+/* Collections */
+.collections {
+  text-align: center;
+  padding: 60px 10%;
+}
+
+.collection-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.collection-grid img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Modern */
+.modern {
+  display: flex;
+  align-items: center;
+  padding: 80px 10%;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.modern img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.modern-text {
+  flex: 1;
+}
+
+.social-icons a {
+  margin-right: 15px;
+  font-size: 1.2rem;
+}
+
+/* Footer */
+.footer {
+  background: #111;
+  color: #fff;
+  padding: 40px 10%;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.footer-links ul {
+  list-style: none;
+}
+
+.footer-links ul li a {
+  color: #c59d5f;
+  text-decoration: none;
+}
+
+.footer-links ul li a:hover {
+  color: #fff;
+}
+
+.copyright {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .feature, .testimonial, .modern {
+    flex-direction: column;
+  }
+  navbar a, .dropdown .dropbtn {
+  color: white;
+  padding: 14px 20px;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+}}
+.navbar {
+      background-color: #333;
+      overflow: hidden;
+    }
+
+    .navbar a {
+      float: left;
+      color: white;
+      text-align: center;
+      padding: 14px 20px;
+      text-decoration: none;
+    }
+
+    .navbar a:hover {
+      background-color: #575757;
+    }
+
+    /* Dropdown container */
+    .dropdown {
+      float: left;
+      overflow: hidden;
+    }
+
+    /* Dropdown button */
+    .dropdown .dropbtn {
+      font-size: 15px;  
+      border: none;
+      outline: none;
+      color: white;
+      padding: 14px 20px;
+      background-color: inherit;
+      cursor: pointer;
+    }
+
+    .navbar a, .dropdown .dropbtn {
+      font-family: inherit;
+    }
+
+    /* Dropdown content (hidden by default) */
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #575757;
+      min-width: 160px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+      z-index: 1;
+    }
+
+    /* Dropdown links */
+    .dropdown-content a {
+      float: none;
+      color: rgb(255, 255, 255);
+      padding: 12px 16px;
+      text-decoration: none;
+      display: block;
+      text-align: left;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #000000;
+    }
+
+    /* Show dropdown on hover */
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+    /* about us pg */
+.aboutus{
+  text-align: center;
+  background: url(./bg.png1.jpg) center/cover no-repeat;
+  height: 700px;
+  padding: 100px;
+  font-weight: bold;
+  font-size: 25px;
+}
+.about-head{
+  color:#c59d5f;
+}
+/* contact us pg */
+.contactus{
+
+  background: url(./bg.png1.jpg) center/cover no-repeat;
+  font-weight: bold;
+  font-size: 20px;
+  height: 2300px;
+  text-align: center;
+  padding: 20px;
+}
+.contact-head{
+  color:#c59d5f;
+}
+/* form */
+.registration-form{
+    background-color: white;
+    padding: 30px;
+    max-width: 600px;
+    margin: auto;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  
+}
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+fieldset{
+    border: 2px solid;
+    padding: 15px;
+    border-radius: 5px;
+}
+legend{
+    padding: 0 10px;
+    font-weight: bold;
+}
+label{
+    margin-top: 10px;
+    display: block;
+    font-weight: 500;
+}
+input,textarea{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid ;
+    border-radius: 4px;
+}
+button{
+    padding: 10px;
+    background-color: lightblue;
+    border: none;
+    color: rgb(0, 0, 0);
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: lightgreen;
+}
+/* styling for thank you page */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background-color: whitesmoke;
+    color: #333;
+}
+.thankyou-container{
+margin: 15%;
+height: 600px;
+}
+.btn{
+display: inline-block;
+margin-top: 20px;
+padding: 10px 20px;
+background: lightgreen;
+color: lightslategray;
+text-decoration: none;
+border-radius: 5px;
+}
+.btn:hover{
+    background: lightblue;
+}
+.registration{
+  background-color: #575757;
+}
+/* rings */
+.rings{
+color:#c59d5f;
+padding: 20px;
+font-size: 30px;
+
+}
+.rings-body{
+  background-color: #000000;
+  height: 900px;
+  
+}
+.rings-cards{
+color: white;
+font-size: 20px;
+}
+.ring-section{
+height: 900px;
+}
+/* earings */
+.earings-section{
+  height: 1100px;
+}
+.earings{
+  color:#c59d5f;
+padding: 20px;
+font-size: 30px;
+}
+.shop-now{
+  height: 2700px;
+}
